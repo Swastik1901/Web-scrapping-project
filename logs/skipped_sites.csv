@@ -1,0 +1,17 @@
+timestamp_utc,firm_name,url,reason,tos_status
+2026-12-22T17:27:02+00:00,Lightspeed India,https://www.lsvp.com/team.md,http_200_or_non_html,Not assessed (page not retrieved); manual ToS review recommended
+2026-12-22T17:27:06+00:00,Lightspeed India,https://www.lsvp.com/companies.md,http_200_or_non_html,Not assessed (page not retrieved); manual ToS review recommended
+2026-12-22T17:27:13+00:00,Blume Ventures,https://blume.vc,http_403_or_non_html,Not assessed (page not retrieved); manual ToS review recommended
+2026-12-22T17:29:06+00:00,Mumbai Angels,https://www.mumbaiangels.com,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:29:11+00:00,Chennai Angels,https://www.chennaiangels.in,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:29:39+00:00,Calcutta Angels,https://www.calcuttaangels.com,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:30:23+00:00,Endiya Partners,https://www.endiyapartners.com,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:30:26+00:00,Orios Venture Partners,https://www.orios.vc,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:30:27+00:00,Pi Ventures,https://www.piventures.vc,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:31:30+00:00,Unicorn India Ventures,https://www.unicornindiaventures.com,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:31:55+00:00,WestBridge Capital,https://www.westbridgecap.com,error_ReadTimeout,Not assessed (page not retrieved); manual ToS review recommended
+2026-12-22T17:32:17+00:00,Bharat Innovation Fund,https://www.bharatinnovationfund.com,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:32:18+00:00,Venture Highway,https://www.venturehighway.vc,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:32:49+00:00,Together Fund,https://www.togetherfund.com,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:33:42+00:00,YourNest Venture Capital,https://www.yournest.com,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
+2026-12-22T17:33:45+00:00,Aavishkaar Capital,https://www.aavishkaar.in,robots_disallowed_or_unreadable,Not fetched (robots.txt disallows); manual ToS review required
